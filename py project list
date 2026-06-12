@@ -1,0 +1,51 @@
+list1 = ['physics', 'chemistry', 1997, 2000];
+list2 = [1, 2, 3, 4, 5];
+list3 = ["a", "b", "c", "d"]
+
+print(list1)
+#list access
+print(list1[0])
+print(list1[2])
+print(list1[-1])
+#list len
+print(len(list2))
+#slicing
+print(list1[:])
+
+
+def match_words(words):
+    ctr = 0
+    lst = []
+    for i in words:
+        if len(i) > 1 and i[0] == i[-1]:
+            ctr += 1
+            lst.append(i)
+            
+    print("List of words with first and last character same\n", lst)
+    return ctr
+    
+count = match_words(['abc', 'cfc', 'xyz', 'aba', '1221'])
+print("Number of count")
+
+L = [4, 5, 1, 2, 9, 7, 10, 8]
+print("Original list :", L)
+
+count = 0
+
+# Finding the sum
+for i in L:
+    count += i
+    
+avg = count/len(L)
+
+print("sum = ", count)
+print("average = ", avg)
+
+# Sorting the elements of the list
+L.sort()
+
+#printing the first element
+print("Smallest element is:", L[0])
+
+#printing the last element
+print("Largest element is:", L[-1])
